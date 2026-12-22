@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d0a">
+<title>Be-Pay | Download App</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080d0a;color:white;font-family:Arial,sans-serif}
+header{text-align:center;padding:22px;border-bottom:1px solid #29372d}
+.logo{font-size:32px;font-weight:900;color:#f6d43b}
+.logo span{color:#25c46a}
+main{max-width:760px;margin:auto;padding:25px 18px}
+.hero{text-align:center;padding:35px 10px}
+.tag{color:#25c46a;font-weight:bold;letter-spacing:2px}
+h1{font-size:36px;color:#f6d43b}
+p{color:#cbd5cd;line-height:1.8}
+.download{display:block;max-width:360px;margin:25px auto;padding:18px;
+background:#25c46a;color:#07120a;text-decoration:none;border-radius:12px;
+font-weight:900;font-size:20px}
+.download:hover{background:#f6d43b}
+.version{color:#25c46a;font-size:14px}
+.section{background:#111b14;border:1px solid #293b2d;border-radius:15px;
+padding:22px;margin:20px 0}
+h2{color:#f6d43b}
+.features{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.feature{background:#18251b;padding:15px;border-radius:10px;color:#dce7de}
+.feature b{display:block;color:#25c46a;margin-bottom:6px}
+.contact a{display:block;text-align:center;text-decoration:none;padding:15px;
+border-radius:10px;margin:12px 0;font-weight:bold}
+.support{background:#f6d43b;color:#111}
+.group{background:#273a2c;color:white;border:1px solid #25c46a;text-align:center}
+footer{text-align:center;padding:25px;color:#87958a;font-size:13px}
+@media(max-width:450px){h1{font-size:29px}.features{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="logo">BE-<span>PAY</span></div></header>
+<main>
+<section class="hero">
+<div class="tag">YOUR MONEY, YOUR CONTROL</div>
+<h1>Be-Pay Android App</h1>
+<p>Task, Reward, Referral এবং Transaction History সহজেই পরিচালনা করুন Be-Pay অ্যাপের মাধ্যমে।</p>
+<a class="download" href="https://github.com/Ibrahim3757/Be-Pay-Download/releases/latest/download/Be-Pay.apk">⬇ DOWNLOAD LATEST APK</a>
+<div class="version" id="version">সর্বশেষ ভার্সন যাচাই হচ্ছে...</div>
+<p>নতুন সংস্করণ প্রকাশিত হলে এই একই লিংক থেকে ডাউনলোড করতে পারবেন।</p>
+</section>
+<section class="section">
+<h2>Be-Pay Features</h2>
+<div class="features">
+<div class="feature"><b>Task</b>উপলব্ধ Task দেখুন ও অংশগ্রহণ করুন।</div>
+<div class="feature"><b>Reward</b>অনুমোদিত Task-এর Reward দেখুন।</div>
+<div class="feature"><b>Referral</b>Referral অগ্রগতি দেখুন।</div>
+<div class="feature"><b>History</b>Transaction-এর অবস্থা দেখুন।</div>
+</div>
+</section>
+<section class="section contact">
+<h2>Help & Community</h2>
+<a class="support" href="https://t.me/BePayOfficialSupportBot" target="_blank">Telegram Support</a>
+<a class="group" href="https://t.me/LQXcZ3Eh5fM1ZmRl"
+target="_blank" rel="noopener noreferrer">
+Official Telegram Group
+</a>
+</section>
+</main>
+<footer>© Be-Pay. All rights reserved.</footer>
+<script>
+fetch('https://api.github.com/repos/Ibrahim3757/Be-Pay-Download/releases/latest')
+.then(r=>{if(!r.ok)throw Error();return r.json()})
+.then(d=>document.getElementById('version').textContent='Latest Version: '+d.tag_name)
+.catch(()=>document.getElementById('version').textContent='Latest version information unavailable');
+</script>
+</body>
+</html>
