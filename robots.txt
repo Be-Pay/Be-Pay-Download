@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://be-pay.github.io/Be-Pay-Download/sitemap.xml
