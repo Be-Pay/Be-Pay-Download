@@ -23,6 +23,10 @@ font-weight:900;font-size:20px}
 .version{color:#25c46a;font-size:14px}
 .section{background:#111b14;border:1px solid #293b2d;border-radius:15px;
 padding:22px;margin:20px 0}
+.admin-opportunity{background:#111b14;border:1px solid #66551b;border-radius:15px;padding:22px 16px;margin:20px 0;text-align:center}
+.admin-title{color:#ffd84a;font-size:23px;font-weight:900;line-height:1.4}
+.admin-subtitle{color:#fff;font-size:19px;font-weight:800;line-height:1.6;margin-top:7px}
+
 h2{color:#f6d43b}
 .features{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .feature{background:#18251b;padding:15px;border-radius:10px;color:#dce7de}
@@ -39,12 +43,16 @@ footer{text-align:center;padding:25px;color:#87958a;font-size:13px}
 <header><div class="logo">BE-<span>PAY</span></div></header>
 <main>
 <section class="hero">
-<div class="tag">YOUR MONEY, YOUR CONTROL</div>
+<div class="tag">Fast. Secure. Reliable.</div>
 <h1>Be-Pay Android App</h1>
 <p>Task, Reward, Referral এবং Transaction History সহজেই পরিচালনা করুন Be-Pay অ্যাপের মাধ্যমে।</p>
-<a class="download" href="https://github.com/Ibrahim3757/Be-Pay-Download/releases/latest/download/Be-Pay.apk">⬇ DOWNLOAD LATEST APK</a>
+<a class="download" href="https://github.com/Be-Pay/Be-Pay-Download/releases/latest/download/Be-Pay.apk">⬇ DOWNLOAD LATEST APK</a>
 <div class="version" id="version">সর্বশেষ ভার্সন যাচাই হচ্ছে...</div>
 <p>নতুন সংস্করণ প্রকাশিত হলে এই একই লিংক থেকে ডাউনলোড করতে পারবেন।</p>
+</section>
+<section class="admin-opportunity" aria-label="Admin recruitment">
+<div class="admin-title">Be-Pay Admin Opportunity</div>
+<div class="admin-subtitle">Be-Pay-তে দায়িত্বশীল সদস্য নিয়োগ</div>
 </section>
 <section class="section">
 <h2>Be-Pay Features</h2>
@@ -66,7 +74,7 @@ Official Telegram Group
 </main>
 <footer>© Be-Pay. All rights reserved.</footer>
 <script>
-fetch('https://api.github.com/repos/Ibrahim3757/Be-Pay-Download/releases/latest')
+fetch('https://api.github.com/repos/Be-Pay/Be-Pay-Download/releases/latest')
 .then(r=>{if(!r.ok)throw Error();return r.json()})
 .then(d=>document.getElementById('version').textContent='Latest Version: '+d.tag_name)
 .catch(()=>document.getElementById('version').textContent='Latest version information unavailable');
